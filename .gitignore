@@ -1,0 +1,19 @@
+# Python általános
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtuális környezetek
+.venv/
+venv/
+ENV/
+
+# Egyéb szerkesztő/IDE fájlok
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Netmiko példákhoz
+config.txt
